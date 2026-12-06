@@ -1,5 +1,5 @@
-Byggd 2026-11-29. 507527 bolag.
+Byggd 2026-12-06. 508535 bolag.
 
-Senast inlästa veckofil: 2026/47_4.zip.
+Senast inlästa veckofil: 2026/48_6.zip.
 
 Källa: Bolagsverket, digitalt inlämnade årsredovisningar (värdefulla datamängder).
